@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-11-13T16:08:20+00:00",
+  "mis_a_jour": "2026-11-25T11:12:49+00:00",
   "etapes": [
     "Premier jour",
     "Première semaine",
@@ -243,7 +243,7 @@
           "titre": "Accès Teams",
           "description": "Vous pouvez en faire la demande depuis le Portail SMAX (vérifier la présence de Teams dans la fiche d'entrée)",
           "type": "Lien vers SMAX",
-          "url": "https://smax.aphp.fr/saw/ess"
+          "url": "https://aphp-pro.aphp.fr/APHPSaclay/SitePages/Outils%20collaboratifs.aspx"
         }
       ]
     },
@@ -327,14 +327,7 @@
       "etape": "Première semaine",
       "theme": "Ressources humaines (RH)",
       "interlocuteurs": [],
-      "ressources": [
-        {
-          "titre": "Livret d'accueil",
-          "description": "Document général contenant : Bienvenue / Les différents statuts dans la fonction publique / Les droits et obligations / Accès aux bâtiments de l'AP-HP / Badge / Bulletin de paie / Temps de travail et GESTIME / Télétravail / La santé au travail / Développement professionnel / Service social / Accès informatiques et téléphoniques / Support informatique / Glossaire / Acronymes usuels",
-          "type": "Document PDF",
-          "url": "https://aphp-pro.aphp.fr/Siege/La%20direction%20des%20ressources%20du%20sige/Accueil%20des%20nouveaux%20arrivants/Livret%20d'accueil%20du%20nouvel%20arrivant%20Si%C3%A8ge-ACHAT-DSN-DRCI-CFDC.pdf"
-        }
-      ]
+      "ressources": []
     },
     {
       "titre": "Qui solliciter en cas de question ?",
@@ -354,6 +347,12 @@
           "description": "Portail de gestion des demandes de supports (via ticket)",
           "type": "Lien vers APHP-PRO",
           "url": "https://smax.aphp.fr/homepage"
+        },
+        {
+          "titre": "Support informatique",
+          "description": "Support informatique (accès, contact, demandes de support, demande accès outils informatiques)",
+          "type": "Lien vers APHP-PRO",
+          "url": "https://aphp-pro.aphp.fr/GS/SitePages/leSupportInformatiqueUnifie.aspx"
         }
       ]
     },
