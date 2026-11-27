@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-11-27T10:54:42+00:00",
+  "mis_a_jour": "2026-11-27T15:21:22+00:00",
   "etapes": [
     "Premier jour",
     "Première semaine",
@@ -395,6 +395,20 @@
           "description": "Hugo, responsable Design et Produit à l'EDS, se présente",
           "type": "Vidéo",
           "url": "https://formaphp.fr/documents/orbisetmoi/Tutoriels_Video/PEC_V1.mp4"
+        }
+      ]
+    },
+    {
+      "titre": "Formation Orbis pour les non-soignants",
+      "etape": "Première année",
+      "theme": "Outils numériques",
+      "interlocuteurs": [],
+      "ressources": [
+        {
+          "titre": "Formation Orbis pour les non-soignants",
+          "description": "Formation Orbis pour les non-soignants",
+          "type": "Vidéo",
+          "url": "https://formaphp.fr/documents/orbisetmoi/Tutoriels_Video/PEC_Formation_Orbis_non_soignants_webinaire.mp4"
         }
       ]
     }
