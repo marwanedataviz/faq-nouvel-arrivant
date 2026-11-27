@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-11-27T10:48:35+00:00",
+  "mis_a_jour": "2026-11-27T10:53:40+00:00",
   "etapes": [
     "Premier jour",
     "Première semaine",
@@ -381,6 +381,20 @@
           "description": "Tutoriels Microsoft Teams",
           "type": "Lien vers APHP-PRO",
           "url": "https://aphp-pro.aphp.fr/Siege/SitePages/collaborezEtCommuniquezEfficacementAvecVotreOutilMicrosoftTeams.aspx"
+        }
+      ]
+    },
+    {
+      "titre": "Découvrez le portrait de Hugo, notre responsable Design et Produit à l'EDS",
+      "etape": "Première semaine",
+      "theme": "Intégrer la DSN",
+      "interlocuteurs": [],
+      "ressources": [
+        {
+          "titre": "Portrait vidéo de Hugo",
+          "description": "Hugo, responsable Design et Produit à l'EDS, se présente",
+          "type": "Vidéo",
+          "url": "https://formaphp.fr/documents/orbisetmoi/Tutoriels_Video/PEC_V1.mp4"
         }
       ]
     }
