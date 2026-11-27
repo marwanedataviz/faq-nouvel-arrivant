@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-11-25T11:12:49+00:00",
+  "mis_a_jour": "2026-11-27T10:48:35+00:00",
   "etapes": [
     "Premier jour",
     "Première semaine",
@@ -243,7 +243,7 @@
           "titre": "Accès Teams",
           "description": "Vous pouvez en faire la demande depuis le Portail SMAX (vérifier la présence de Teams dans la fiche d'entrée)",
           "type": "Lien vers SMAX",
-          "url": "https://aphp-pro.aphp.fr/APHPSaclay/SitePages/Outils%20collaboratifs.aspx"
+          "url": "https://aphp-pro.aphp.fr/GS/SitePages/lesOutilsCollaboratifs.aspx"
         }
       ]
     },
@@ -367,6 +367,20 @@
           "description": "Outil de visualisation des applicatifs présents dans le SI + annuaire de contact",
           "type": "Lien vers internet",
           "url": "https://vision360.aphp.fr/pages/54f25e1769284125.htm"
+        }
+      ]
+    },
+    {
+      "titre": "Collaborez et communiquez efficacement avec votre outil Microsoft Teams",
+      "etape": "Première semaine",
+      "theme": "Outils numériques",
+      "interlocuteurs": [],
+      "ressources": [
+        {
+          "titre": "Outil TEAMS support",
+          "description": "Tutoriels Microsoft Teams",
+          "type": "Lien vers APHP-PRO",
+          "url": "https://aphp-pro.aphp.fr/Siege/SitePages/collaborezEtCommuniquezEfficacementAvecVotreOutilMicrosoftTeams.aspx"
         }
       ]
     }
