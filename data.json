@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-11-27T15:21:22+00:00",
+  "mis_a_jour": "2026-12-04T03:06:45+00:00",
   "etapes": [
     "Premier jour",
     "Première semaine",
@@ -363,9 +363,9 @@
       "interlocuteurs": [],
       "ressources": [
         {
-          "titre": "VISION 360",
+          "titre": "Cartographie du SI AP-HP",
           "description": "Outil de visualisation des applicatifs présents dans le SI + annuaire de contact",
-          "type": "Lien vers internet",
+          "type": "Lien vers VISION360",
           "url": "https://vision360.aphp.fr/pages/54f25e1769284125.htm"
         }
       ]
